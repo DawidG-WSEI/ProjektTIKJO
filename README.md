@@ -42,3 +42,7 @@ npm run test:ui
 * `cypress/support/selectors.ts` - obiekt agregujący wszystkie selektory.
 * `cypress/support/commands.ts` - definicje własnych komend Cypressa.
 * `cypress/support/types.ts` - definicje interfejsów TypeScript opisujących struktury danych.
+
+## Screenshot po uruchomieniu testów headless
+
+<img width="742" height="582" alt="image" src="https://github.com/user-attachments/assets/0eb88950-0728-46f8-9b4e-cf57630ee100" />
